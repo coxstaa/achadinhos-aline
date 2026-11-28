@@ -1,0 +1,10 @@
+ACHADINHOS DA ALINE - lojinha
+
+Para ver a loja no computador: abra o arquivo index.html (duplo clique).
+
+Para mudar preços, nomes ou o WhatsApp: abra o index.html no Bloco de Notas
+e procure a parte "CONFIGURAÇÃO".
+ - WHATSAPP = número com 55 + DDD, só números (ex.: 5519993363535)
+ - Cada produto é uma linha: ['Marca','Nome','Categoria',preço]
+   O preço usa ponto no lugar da vírgula (ex.: 139.9 = R$ 139,90).
+   A linha 1 usa a foto img/p01.jpg, a linha 2 usa img/p02.jpg, e assim por diante.
